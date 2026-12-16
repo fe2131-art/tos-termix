@@ -1,0 +1,140 @@
+# ============================================================
+# Multilingual file for the termix TOS 7 Docker
+# application. File name MUST be: termix.lang
+# 26 languages per guide 8.5.1. Sections not translated are
+# filled with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# First account created is the administrator; there are no
+# default credentials. Keep port 19360 on a trusted LAN only.
+# ============================================================
+
+
+[zh-cn]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix 是一款开源的网页终端和 SSH 客户端：通过浏览器连接服务器，支持标签页、保存的主机和内置终端。基于官方 termixssh/termix Docker Hub 镜像（v26.12.1；Apache-2.0）原样打包，在您的 TerraMaster NAS 上以单个容器运行，地址为 http://<NAS>:19360（容器内 8080）。您的主机、凭据和设置仅保存在本 NAS 应用数据文件夹中（/app/data，SQLite），仅发送到您选择的 SSH 主机。以无特权用户（uid/gid 1000:1000）运行，无 root。您创建的第一个帐户即为管理员，没有默认凭据，请及时创建。内置的遥测插件需在初次设置时经您同意才启用，插件页面会在 GitHub 上查找新版本；详见下方的隐私政策。纯 HTTP。首次下载约 224 MB，数秒内启动。"
+
+[zh-hk]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix 是一款開源的網頁終端和 SSH 客戶端：透過瀏覽器連接伺服器，支援分頁、已儲存的主機和內置終端。基於官方 termixssh/termix Docker Hub 映像（v26.12.1；Apache-2.0）原樣打包，在您的 TerraMaster NAS 上以單個容器運行，地址為 http://<NAS>:19360（容器內 8080）。您的主機、憑據和設定僅儲存在本 NAS 應用程式資料資料夾中（/app/data，SQLite），僅傳送到您選擇的 SSH 主機。以無特權使用者（uid/gid 1000:1000）運行，無 root。您建立的第一個帳戶即為管理員，沒有預設憑據，請及時建立。內置的遙測插件需在初次設定時經您同意才啟用，插件頁面會在 GitHub 上查找新版本；詳見下方的隱私政策。純 HTTP。首次下載約 224 MB，數秒內啟動。"
+
+[en-us]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix is an open-source web terminal and SSH client: connect to your servers from the browser, with tabs, saved hosts and a built-in terminal. Packaged unmodified from the official termixssh/termix Docker Hub image (v26.12.1; Apache-2.0) in a single container on your TerraMaster NAS at http://<NAS>:19360 (8080 in the container). Your hosts, credentials and settings are stored only in the app data folder on this NAS (/app/data, SQLite) and are sent only to the SSH hosts you choose. Runs as an unprivileged user (uid/gid 1000:1000), no root. The first account you create is the administrator; there are no default credentials, so create it promptly. The bundled telemetry plugin is opt-in with your consent at onboarding, and the Plugins page looks up new releases on GitHub; see the privacy policy below. Plain HTTP. First download about 224 MB; starts in a few seconds."
+
+[ko-kr]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix는 오픈소스 웹 터미널 및 SSH 클라이언트입니다. 브라우저에서 탭, 저장된 호스트, 내장 터미널로 서버에 연결합니다. 공식 termixssh/termix Docker Hub 이미지(v26.12.1, Apache-2.0)를 수정 없이 단일 컨테이너로 TerraMaster NAS에 패키징했습니다. 주소는 http://<NAS>:19360(컨테이너 내부 8080)입니다. 호스트, 자격 증명, 설정은 이 NAS의 앱 데이터 폴더(/app/data, SQLite)에만 저장되며, 사용자가 선택한 SSH 호스트에만 전송됩니다. 비특권 사용자(uid/gid 1000:1000)로 실행되며 root를 사용하지 않습니다. 처음 만드는 계정이 관리자이며 기본 자격 증명이 없으므로 즉시 만드세요. 번들된 텔레메트리 플러그인은 온보딩 시 동의한 경우에만 활성화되며, 플러그인 페이지는 GitHub에서 새 릴리스를 조회합니다. 자세한 내용은 아래 개인정보처리방침을 참조하세요. 일반 HTTP입니다. 첫 다운로드는 약 224MB이며 몇 초 만에 시작됩니다."
+
+[ja-jp]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "TermixはオープンソースのWebターミナル／SSHクライアントです。タブ、保存したホスト、内蔵ターミナルを使ってブラウザからサーバーに接続できます。公式の termixssh/termix Docker Hub イメージ（v26.12.1、Apache-2.0）を無改変で単一コンテナとしてTerraMaster NASにパッケージしました。アドレスは http://<NAS>:19360（コンテナ内8080）です。ホスト、認証情報、設定はこのNASのアプリデータフォルダ（/app/data、SQLite）にのみ保存され、あなたが選んだSSHホストにのみ送信されます。非特権ユーザー（uid/gid 1000:1000）で動作し、rootは使いません。最初に作成したアカウントが管理者となり、既定の認証情報はありませんので速やかに作成してください。同梱のテレメトリプラグインは初回設定時の同意があって初めて有効になり、プラグインページはGitHubで新リリースを確認します。詳しくは下記のプライバシーポリシーをご覧ください。平文HTTPです。初回ダウンロードは約224MBで、数秒で起動します。"
+
+[de-de]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix ist ein Open-Source-Web-Terminal und SSH-Client: Verbinden Sie sich vom Browser aus mit Ihren Servern, mit Tabs, gespeicherten Hosts und einem eingebauten Terminal. Unverändert aus dem offiziellen termixssh/termix-Docker-Hub-Image (v26.12.1; Apache-2.0) in einem einzigen Container auf Ihrem TerraMaster NAS verpackt, unter http://<NAS>:19360 (8080 im Container). Ihre Hosts, Anmeldedaten und Einstellungen werden nur im App-Datenordner auf diesem NAS gespeichert (/app/data, SQLite) und nur an die von Ihnen gewählten SSH-Hosts gesendet. Läuft als unprivilegierter Benutzer (uid/gid 1000:1000), kein Root. Das erste Konto, das Sie erstellen, ist der Administrator; es gibt keine Standard-Anmeldedaten, also legen Sie es umgehend an. Das mitgelieferte Telemetrie-Plugin ist nur mit Ihrer Zustimmung beim Onboarding aktiv, und die Plugin-Seite sucht auf GitHub nach neuen Versionen; siehe Datenschutzrichtlinie unten. Reines HTTP. Erster Download ca. 224 MB; startet in wenigen Sekunden."
+
+[fr-fr]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix est un terminal Web et client SSH open source : connectez-vous à vos serveurs depuis le navigateur, avec des onglets, des hôtes enregistrés et un terminal intégré. Empaqueté sans modification à partir de l'image Docker Hub officielle termixssh/termix (v26.12.1 ; Apache-2.0) dans un seul conteneur sur votre NAS TerraMaster, à l'adresse http://<NAS>:19360 (8080 dans le conteneur). Vos hôtes, identifiants et réglages sont stockés uniquement dans le dossier de données de l'application sur ce NAS (/app/data, SQLite) et ne sont envoyés qu'aux hôtes SSH que vous choisissez. Fonctionne en utilisateur non privilégié (uid/gid 1000:1000), sans root. Le premier compte que vous créez est l'administrateur ; il n'y a pas d'identifiants par défaut, créez-le donc rapidement. Le plugin de télémétrie fourni n'est actif qu'avec votre consentement lors de l'intégration, et la page Plugins recherche les nouvelles versions sur GitHub ; voir la politique de confidentialité ci-dessous. HTTP simple. Premier téléchargement d'environ 224 Mo ; démarre en quelques secondes."
+
+[it-it]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix è un terminale Web e client SSH open source: connettiti ai tuoi server dal browser, con schede, host salvati e un terminale integrato. Impacchettato senza modifiche dall'immagine Docker Hub ufficiale termixssh/termix (v26.12.1; Apache-2.0) in un unico contenitore sul tuo NAS TerraMaster, all'indirizzo http://<NAS>:19360 (8080 nel contenitore). Host, credenziali e impostazioni sono memorizzati solo nella cartella dati dell'app su questo NAS (/app/data, SQLite) e vengono inviati solo agli host SSH da te scelti. Funziona come utente non privilegiato (uid/gid 1000:1000), senza root. Il primo account che crei è l'amministratore; non ci sono credenziali predefinite, quindi crealo subito. Il plugin di telemetria incluso è attivo solo con il tuo consenso durante l'onboarding e la pagina Plugin cerca le nuove versioni su GitHub; vedi l'informativa sulla privacy qui sotto. HTTP semplice. Primo download di circa 224 MB; si avvia in pochi secondi."
+
+[es-es]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix es un terminal web y cliente SSH de código abierto: conéctate a tus servidores desde el navegador, con pestañas, hosts guardados y una terminal integrada. Empaquetado sin modificaciones a partir de la imagen oficial de Docker Hub termixssh/termix (v26.12.1; Apache-2.0) en un solo contenedor en tu NAS TerraMaster, en http://<NAS>:19360 (8080 dentro del contenedor). Tus hosts, credenciales y ajustes se guardan solo en la carpeta de datos de la app en este NAS (/app/data, SQLite) y solo se envían a los hosts SSH que elijas. Se ejecuta como usuario sin privilegios (uid/gid 1000:1000), sin root. La primera cuenta que crees es la administradora; no hay credenciales predeterminadas, así que créala cuanto antes. El plugin de telemetría incluido solo se activa con tu consentimiento durante la configuración inicial, y la página de plugins busca nuevas versiones en GitHub; consulta la política de privacidad más abajo. HTTP simple. Primera descarga de unos 224 MB; arranca en pocos segundos."
+
+[hu-hu]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "A Termix nyílt forráskódú webes terminál és SSH-kliens: böngészőből csatlakozhat a szervereihez, fülekkel, mentett hosztokkal és beépített terminállal. Módosítás nélkül csomagolva a hivatalos termixssh/termix Docker Hub lemezképből (v26.12.1; Apache-2.0), egyetlen tárolóban a TerraMaster NAS-on, a http://<NAS>:19360 címen (a tárolón belül 8080). A hosztok, hitelesítő adatok és beállítások csak ezen a NAS-on, az alkalmazás adatmappájában tárolódnak (/app/data, SQLite), és csak az Ön által választott SSH-hosztokra kerülnek elküldésre. Nem privilegizált felhasználóként fut (uid/gid 1000:1000), root nélkül. Az első létrehozott fiók a rendszergazda; nincsenek alapértelmezett hitelesítő adatok, ezért hozza létre azonnal. A mellékelt telemetriai bővítmény csak az Ön beleegyezésével aktiválódik a beállításkor, a Bővítmények oldal pedig a GitHubon keresi az új kiadásokat; lásd az alábbi adatvédelmi irányelvet. Egyszerű HTTP. Az első letöltés körülbelül 224 MB; néhány másodperc alatt elindul."
+
+[pl-pl]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix to terminal internetowy i klient SSH o otwartym kodzie źródłowym: łącz się ze swoimi serwerami z przeglądarki, z kartami, zapisanymi hostami i wbudowanym terminalem. Spakietowany bez modyfikacji z oficjalnego obrazu Docker Hub termixssh/termix (v26.12.1; Apache-2.0) w jednym kontenerze na Twoim NAS TerraMaster, pod adresem http://<NAS>:19360 (8080 w kontenerze). Twoje hosty, dane logowania i ustawienia są przechowywane tylko w folderze danych aplikacji na tym NAS (/app/data, SQLite) i wysyłane tylko do wybranych przez Ciebie hostów SSH. Działa jako nieuprzywilejowany użytkownik (uid/gid 1000:1000), bez roota. Pierwsze utworzone konto jest administratorem; nie ma domyślnych danych logowania, więc utwórz je od razu. Dołączona wtyczka telemetryczna jest aktywna tylko za Twoją zgodą podczas wstępnej konfiguracji, a strona wtyczek sprawdza nowe wydania na GitHubie; zobacz politykę prywatności poniżej. Zwykłe HTTP. Pierwsze pobranie ok. 224 MB; uruchamia się w kilka sekund."
+
+[tr-tr]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix, açık kaynaklı bir web terminali ve SSH istemcisidir: sekmeler, kayıtlı ana bilgisayarlar ve yerleşik terminal ile tarayıcıdan sunucularınıza bağlanın. Resmi termixssh/termix Docker Hub görüntüsünden (v26.12.1; Apache-2.0) değiştirilmeden, TerraMaster NAS'ınızda tek bir kapsayıcı olarak paketlenmiştir; adres http://<NAS>:19360 (kapsayıcı içinde 8080). Ana bilgisayarlarınız, kimlik bilgileriniz ve ayarlarınız yalnızca bu NAS'taki uygulama veri klasöründe (/app/data, SQLite) saklanır ve yalnızca seçtiğiniz SSH ana bilgisayarlarına gönderilir. Ayrıcalıksız kullanıcı (uid/gid 1000:1000) olarak çalışır, root yoktur. Oluşturduğunuz ilk hesap yöneticidir; varsayılan kimlik bilgisi yoktur, bu yüzden hemen oluşturun. Birlikte gelen telemetri eklentisi yalnızca ilk kurulumda onayınızla etkinleşir ve Eklentiler sayfası GitHub'da yeni sürümleri arar; aşağıdaki gizlilik politikasına bakın. Düz HTTP. İlk indirme yaklaşık 224 MB; birkaç saniyede başlar."
+
+[ru-ru]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix — терминал в браузере и SSH-клиент с открытым исходным кодом: подключайтесь к своим серверам из браузера, со вкладками, сохранёнными хостами и встроенным терминалом. Упакован без изменений из официального образа Docker Hub termixssh/termix (v26.12.1; Apache-2.0) в одном контейнере на вашем NAS TerraMaster по адресу http://<NAS>:19360 (8080 внутри контейнера). Ваши хосты, учётные данные и настройки хранятся только в папке данных приложения на этом NAS (/app/data, SQLite) и отправляются только на выбранные вами SSH-хосты. Работает от непривилегированного пользователя (uid/gid 1000:1000), без root. Первая созданная вами учётная запись — администратор; учётных данных по умолчанию нет, поэтому создайте её сразу. Встроенный плагин телеметрии включается только с вашего согласия при начальной настройке, а страница плагинов проверяет новые выпуски на GitHub; см. политику конфиденциальности ниже. Обычный HTTP. Первая загрузка около 224 МБ; запуск за несколько секунд."
+
+[pt-pt]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "O Termix é um terminal Web e cliente SSH de código aberto: ligue-se aos seus servidores a partir do navegador, com separadores, anfitriões guardados e um terminal integrado. Empacotado sem modificações a partir da imagem oficial do Docker Hub termixssh/termix (v26.12.1; Apache-2.0) num único contentor no seu NAS TerraMaster, em http://<NAS>:19360 (8080 dentro do contentor). Os seus anfitriões, credenciais e definições são guardados apenas na pasta de dados da aplicação neste NAS (/app/data, SQLite) e só são enviados para os anfitriões SSH que escolher. Corre como utilizador sem privilégios (uid/gid 1000:1000), sem root. A primeira conta que criar é a de administrador; não há credenciais predefinidas, por isso crie-a de imediato. O plugin de telemetria incluído só é ativado com o seu consentimento durante a configuração inicial, e a página de Plugins procura novas versões no GitHub; consulte a política de privacidade abaixo. HTTP simples. Primeira transferência de cerca de 224 MB; arranca em poucos segundos."
+
+[cs-cz]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix je webový terminál a SSH klient s otevřeným zdrojovým kódem: připojujte se ke svým serverům z prohlížeče, s kartami, uloženými hostiteli a vestavěným terminálem. Zabalen beze změn z oficiálního obrazu Docker Hub termixssh/termix (v26.12.1; Apache-2.0) v jediném kontejneru na vašem NAS TerraMaster na adrese http://<NAS>:19360 (8080 uvnitř kontejneru). Vaši hostitelé, přihlašovací údaje a nastavení jsou uloženy pouze ve složce dat aplikace na tomto NAS (/app/data, SQLite) a odesílají se pouze hostitelům SSH, které si zvolíte. Běží jako neprivilegovaný uživatel (uid/gid 1000:1000), bez roota. První účet, který vytvoříte, je správce; neexistují výchozí přihlašovací údaje, proto jej vytvořte ihned. Přibalený zásuvný modul telemetrie se aktivuje pouze s vaším souhlasem při úvodním nastavení a stránka zásuvných modulů vyhledává nové verze na GitHubu; viz zásady ochrany osobních údajů níže. Prosté HTTP. První stažení asi 224 MB; spustí se během několika sekund."
+
+[da-dk]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix er en open source webterminal og SSH-klient: Forbind til dine servere fra browseren med faner, gemte værter og en indbygget terminal. Pakket uændret fra det officielle termixssh/termix Docker Hub-image (v26.12.1; Apache-2.0) i en enkelt container på dit TerraMaster NAS på http://<NAS>:19360 (8080 i containeren). Dine værter, legitimationsoplysninger og indstillinger gemmes kun i appens datamappe på dette NAS (/app/data, SQLite) og sendes kun til de SSH-værter, du vælger. Kører som en uprivilegeret bruger (uid/gid 1000:1000), uden root. Den første konto, du opretter, er administratoren; der er ingen standardlegitimationsoplysninger, så opret den med det samme. Det medfølgende telemetri-plugin er kun aktivt med dit samtykke under onboarding, og siden Plugins søger efter nye udgivelser på GitHub; se privatlivspolitikken nedenfor. Almindelig HTTP. Første download ca. 224 MB; starter på få sekunder."
+
+[nl-nl]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix is een opensource-webterminal en SSH-client: verbind vanaf de browser met je servers, met tabbladen, opgeslagen hosts en een ingebouwde terminal. Ongewijzigd verpakt uit de officiële termixssh/termix Docker Hub-image (v26.12.1; Apache-2.0) in één container op je TerraMaster NAS op http://<NAS>:19360 (8080 in de container). Je hosts, inloggegevens en instellingen worden alleen opgeslagen in de appdatamap op deze NAS (/app/data, SQLite) en alleen verzonden naar de SSH-hosts die je kiest. Draait als een gebruiker zonder rechten (uid/gid 1000:1000), geen root. Het eerste account dat je aanmaakt is de beheerder; er zijn geen standaard inloggegevens, dus maak het meteen aan. De meegeleverde telemetrieplugin is alleen actief met jouw toestemming tijdens de onboarding, en de pagina Plugins zoekt op GitHub naar nieuwe releases; zie het privacybeleid hieronder. Gewone HTTP. Eerste download ongeveer 224 MB; start binnen enkele seconden."
+
+[nb-no]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix er en åpen kildekode webterminal og SSH-klient: Koble til serverne dine fra nettleseren, med faner, lagrede verter og en innebygd terminal. Pakket uendret fra det offisielle termixssh/termix Docker Hub-bildet (v26.12.1; Apache-2.0) i én enkelt container på ditt TerraMaster NAS på http://<NAS>:19360 (8080 i containeren). Vertene, legitimasjonen og innstillingene dine lagres kun i appens datamappe på denne NAS-en (/app/data, SQLite) og sendes kun til SSH-vertene du velger. Kjører som en uprivilegert bruker (uid/gid 1000:1000), uten root. Den første kontoen du oppretter er administratoren; det finnes ingen standardlegitimasjon, så opprett den med en gang. Den medfølgende telemetripluginen er kun aktiv med ditt samtykke under onboarding, og Plugins-siden søker etter nye utgivelser på GitHub; se personvernerklæringen nedenfor. Vanlig HTTP. Første nedlasting ca. 224 MB; starter på få sekunder."
+
+[sv-se]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix är en webterminal och SSH-klient med öppen källkod: Anslut till dina servrar från webbläsaren, med flikar, sparade värdar och en inbyggd terminal. Paketerad utan ändringar från den officiella termixssh/termix Docker Hub-avbildningen (v26.12.1; Apache-2.0) i en enda container på din TerraMaster NAS på http://<NAS>:19360 (8080 i containern). Dina värdar, inloggningsuppgifter och inställningar lagras endast i appens datamapp på denna NAS (/app/data, SQLite) och skickas endast till de SSH-värdar du väljer. Körs som en oprivilegierad användare (uid/gid 1000:1000), utan root. Det första konto du skapar är administratören; det finns inga standarduppgifter, så skapa det omgående. Det medföljande telemetripluginet är endast aktivt med ditt samtycke under onboarding, och sidan Plugins söker efter nya versioner på GitHub; se integritetspolicyn nedan. Vanlig HTTP. Första nedladdningen cirka 224 MB; startar på några sekunder."
+
+[el-gr]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Το Termix είναι ένα τερματικό ιστού και πρόγραμμα-πελάτης SSH ανοιχτού κώδικα: συνδεθείτε στους διακομιστές σας από το πρόγραμμα περιήγησης, με καρτέλες, αποθηκευμένους κεντρικούς υπολογιστές και ενσωματωμένο τερματικό. Συσκευασμένο χωρίς τροποποιήσεις από την επίσημη εικόνα Docker Hub termixssh/termix (v26.12.1· Apache-2.0) σε ένα μόνο κοντέινερ στο TerraMaster NAS σας στη διεύθυνση http://<NAS>:19360 (8080 μέσα στο κοντέινερ). Οι κεντρικοί υπολογιστές, τα διαπιστευτήρια και οι ρυθμίσεις σας αποθηκεύονται μόνο στον φάκελο δεδομένων της εφαρμογής σε αυτό το NAS (/app/data, SQLite) και αποστέλλονται μόνο στους κεντρικούς υπολογιστές SSH που επιλέγετε. Εκτελείται ως μη προνομιούχος χρήστης (uid/gid 1000:1000), χωρίς root. Ο πρώτος λογαριασμός που δημιουργείτε είναι ο διαχειριστής· δεν υπάρχουν προεπιλεγμένα διαπιστευτήρια, οπότε δημιουργήστε τον αμέσως. Το ενσωματωμένο πρόσθετο τηλεμετρίας ενεργοποιείται μόνο με τη συγκατάθεσή σας κατά την εισαγωγή και η σελίδα Plugins αναζητά νέες εκδόσεις στο GitHub· δείτε την πολιτική απορρήτου παρακάτω. Απλό HTTP. Πρώτη λήψη περίπου 224 MB· ξεκινά σε λίγα δευτερόλεπτα."
+
+[ro-ro]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix este un terminal web și client SSH cu sursă deschisă: conectați-vă la serverele dvs. din browser, cu file, gazde salvate și un terminal încorporat. Împachetat nemodificat din imaginea oficială Docker Hub termixssh/termix (v26.12.1; Apache-2.0) într-un singur container pe NAS-ul dvs. TerraMaster, la adresa http://<NAS>:19360 (8080 în container). Gazdele, datele de autentificare și setările dvs. sunt stocate numai în folderul de date al aplicației de pe acest NAS (/app/data, SQLite) și sunt trimise numai către gazdele SSH pe care le alegeți. Rulează ca utilizator fără privilegii (uid/gid 1000:1000), fără root. Primul cont pe care îl creați este administratorul; nu există date de autentificare implicite, așa că creați-l imediat. Pluginul de telemetrie inclus este activ numai cu consimțământul dvs. la configurarea inițială, iar pagina Plugins caută versiuni noi pe GitHub; consultați politica de confidențialitate de mai jos. HTTP simplu. Prima descărcare de aproximativ 224 MB; pornește în câteva secunde."
+
+[th-th]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix คือเว็บเทอร์มินัลและไคลเอ็นต์ SSH แบบโอเพนซอร์ส: เชื่อมต่อกับเซิร์ฟเวอร์ของคุณจากเบราว์เซอร์ ด้วยแท็บ โฮสต์ที่บันทึกไว้ และเทอร์มินัลในตัว บรรจุโดยไม่แก้ไขจากอิมเมจ Docker Hub อย่างเป็นทางการ termixssh/termix (v26.12.1; Apache-2.0) ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณที่ http://<NAS>:19360 (8080 ภายในคอนเทนเนอร์) โฮสต์ ข้อมูลประจำตัว และการตั้งค่าของคุณจะถูกเก็บไว้เฉพาะในโฟลเดอร์ข้อมูลของแอปบน NAS นี้ (/app/data, SQLite) และจะส่งไปยังโฮสต์ SSH ที่คุณเลือกเท่านั้น ทำงานเป็นผู้ใช้ที่ไม่มีสิทธิ์ (uid/gid 1000:1000) ไม่มี root บัญชีแรกที่คุณสร้างคือผู้ดูแลระบบ ไม่มีข้อมูลประจำตัวเริ่มต้น ดังนั้นให้สร้างทันที ปลั๊กอินเทเลเมทรีที่มาพร้อมจะทำงานก็ต่อเมื่อคุณให้ความยินยอมตอนเริ่มต้นใช้งาน และหน้า Plugins จะค้นหารุ่นใหม่บน GitHub ดูนโยบายความเป็นส่วนตัวด้านล่าง HTTP ธรรมดา ดาวน์โหลดครั้งแรกประมาณ 224 MB เริ่มทำงานภายในไม่กี่วินาที"
+
+[vi-vn]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix là thiết bị đầu cuối web và ứng dụng SSH mã nguồn mở: kết nối tới máy chủ của bạn từ trình duyệt, với tab, máy chủ đã lưu và thiết bị đầu cuối tích hợp. Đóng gói không thay đổi từ image Docker Hub chính thức termixssh/termix (v26.12.1; Apache-2.0) trong một container duy nhất trên NAS TerraMaster của bạn tại http://<NAS>:19360 (8080 trong container). Máy chủ, thông tin đăng nhập và cài đặt của bạn chỉ được lưu trong thư mục dữ liệu của ứng dụng trên NAS này (/app/data, SQLite) và chỉ được gửi tới các máy chủ SSH mà bạn chọn. Chạy dưới dạng người dùng không có đặc quyền (uid/gid 1000:1000), không root. Tài khoản đầu tiên bạn tạo là quản trị viên; không có thông tin đăng nhập mặc định, vì vậy hãy tạo ngay. Plugin đo từ xa đi kèm chỉ hoạt động khi bạn đồng ý lúc thiết lập ban đầu, và trang Plugins tra cứu bản phát hành mới trên GitHub; xem chính sách quyền riêng tư bên dưới. HTTP thuần. Tải xuống lần đầu khoảng 224 MB; khởi động trong vài giây."
+
+[id-id]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix adalah terminal web dan klien SSH sumber terbuka: sambungkan ke server Anda dari peramban, dengan tab, host tersimpan, dan terminal bawaan. Dikemas tanpa perubahan dari image Docker Hub resmi termixssh/termix (v26.12.1; Apache-2.0) dalam satu container di NAS TerraMaster Anda di http://<NAS>:19360 (8080 di dalam container). Host, kredensial, dan pengaturan Anda hanya disimpan di folder data aplikasi pada NAS ini (/app/data, SQLite) dan hanya dikirim ke host SSH yang Anda pilih. Berjalan sebagai pengguna tanpa hak istimewa (uid/gid 1000:1000), tanpa root. Akun pertama yang Anda buat adalah administrator; tidak ada kredensial bawaan, jadi segera buat. Plugin telemetri bawaan hanya aktif dengan persetujuan Anda saat penyiapan awal, dan halaman Plugins mencari rilis baru di GitHub; lihat kebijakan privasi di bawah. HTTP biasa. Unduhan pertama sekitar 224 MB; mulai dalam beberapa detik."
+
+[ar-sa]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix هو طرفية ويب وعميل SSH مفتوح المصدر: اتصل بخوادمك من المتصفح، مع علامات تبويب ومضيفين محفوظين وطرفية مدمجة. مُعبأ دون تعديل من صورة Docker Hub الرسمية termixssh/termix (v26.12.1؛ Apache-2.0) في حاوية واحدة على جهاز TerraMaster NAS الخاص بك على العنوان http://<NAS>:19360 (8080 داخل الحاوية). يتم تخزين مضيفيك وبيانات اعتمادك وإعداداتك فقط في مجلد بيانات التطبيق على هذا الجهاز (/app/data، SQLite) وتُرسل فقط إلى مضيفي SSH الذين تختارهم. يعمل كمستخدم غير متميز (uid/gid 1000:1000)، بدون root. أول حساب تنشئه هو المسؤول؛ لا توجد بيانات اعتماد افتراضية، لذا أنشئه فورا. مكون القياس عن بعد المرفق يعمل فقط بموافقتك أثناء الإعداد الأولي، وتبحث صفحة Plugins عن الإصدارات الجديدة على GitHub؛ راجع سياسة الخصوصية أدناه. HTTP عادي. التنزيل الأول حوالي 224 ميغابايت؛ يبدأ خلال ثوان قليلة."
+
+[he-il]
+name = "Termix"
+auth = "__PUBLISHER__"
+descript = "Termix הוא מסוף אינטרנט ולקוח SSH בקוד פתוח: התחברו לשרתים שלכם מהדפדפן, עם לשוניות, מארחים שמורים ומסוף מובנה. ארוז ללא שינויים מתמונת Docker Hub הרשמית termixssh/termix (v26.12.1; Apache-2.0) במכולה אחת ב־TerraMaster NAS שלכם בכתובת http://<NAS>:19360 (8080 בתוך המכולה). המארחים, פרטי ההתחברות וההגדרות שלכם נשמרים רק בתיקיית נתוני האפליקציה ב־NAS זה (/app/data, SQLite) ונשלחים רק למארחי ה־SSH שתבחרו. פועל כמשתמש ללא הרשאות (uid/gid 1000:1000), ללא root. החשבון הראשון שתיצרו הוא המנהל; אין פרטי התחברות ברירת מחדל, לכן צרו אותו מיד. תוסף הטלמטריה המצורף פעיל רק בהסכמתכם במהלך ההגדרה הראשונית, ודף התוספים מחפש גרסאות חדשות ב־GitHub; ראו את מדיניות הפרטיות למטה. HTTP רגיל. ההורדה הראשונה כ־224 MB; מתחיל תוך שניות ספורות."
