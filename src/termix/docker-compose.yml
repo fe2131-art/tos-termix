@@ -1,0 +1,47 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Termix 26.12.1: web-based terminal and SSH client, single
+    # container on port 8080. Packaged unmodified from the
+    # official termixssh/termix Docker Hub image, version
+    # pinned 26.12.1 for amd64 and arm64 (verified from the
+    # Docker Hub API), not latest. Licence: Apache-2.0 (upstream
+    # LICENSE bundled verbatim as upstream-LICENSE.txt). This
+    # package is not affiliated with or endorsed by the
+    # Termix project.
+    image: termixssh/termix:26.12.1
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # Web UI only: <NAS>:19360 (8080 inside the container, the
+    # only published port).
+    ports:
+      - "19360:8080"
+    # App data folder: hosts, credentials and settings live in
+    # /app/data (SQLite by default).
+    volumes:
+      - /Volume1/DockerAppData/__APP_ID__/data:/app/data
+    # The upstream entrypoint drops privileges to the node user
+    # with PUID/PGID (defaults 1000), so this package runs it
+    # as 1000:1000. With a non-root user the entrypoint skips
+    # its root-only chown/groupmod branch entirely. No root
+    # phase exists at any point and no root exemption is needed.
+    # The TOS installer chowns the data folder to the app user
+    # before first start, as the upstream strict setup requires.
+    user: "1000:1000"
+    # The image ships its own healthcheck (termix-health, which
+    # probes the internal backend at 127.0.0.1:30001/health);
+    # this package repeats the same probe with the same
+    # timings as the image (interval 30s, timeout 10s,
+    # start-period 60s, retries 3).
+    healthcheck:
+      test: ["CMD", "termix-health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 19360
+    protocol: http
